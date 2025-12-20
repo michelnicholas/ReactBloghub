@@ -1,5 +1,8 @@
 // STEP 1: COMPONENT
 function BlogGrid({ posts, onLike }) {
+
+
+
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 py-12">
       {posts.map((post) => (
@@ -13,10 +16,16 @@ function BlogGrid({ posts, onLike }) {
           </p>
           <button
             onClick={() => onLike(post.id)}
-            className="block mx-auto text-red-500 hover:text-red-700"
+             className="block mx-auto text-red-500 hover:text-red-700"
+
           >
             ❤️
           </button>
+         <p className="text-center text-sm">
+  {post.liked ? "Liked" : "Not liked"}
+</p>
+
+
           <button className="block mx-auto bg-blue-600 text-white p-3 rounded-lg hover:shadow-xl hover:scale-105 ">
             Read More
           </button>

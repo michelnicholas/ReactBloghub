@@ -21,6 +21,7 @@ function App() {
   const handleCategoryChange = (category) => {
     setSelectedCategory(category);
   };
+  
 
   const handleLike = (postId) => {
     const updatedPosts = posts.map((post) => {
@@ -45,7 +46,7 @@ function App() {
       />
       <Hero />
       <FeaturedPost post={posts[0]} onLike={handleLike} />
-      <BlogGrid posts={filteredPosts} />
+      <BlogGrid posts={filteredPosts} onLike={handleLike} />
       <Footer />
     </div>
   );
